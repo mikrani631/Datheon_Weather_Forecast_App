@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="weather-app">
+
+        <header>
+            <h1>Weather Dashboard</h1>
+            <p>Discover weather around the world</p>
+        </header>
+
+        <div class="search-box">
+            <div class="search-wrapper">
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Search any city worldwide..."
+                    autocomplete="off"
+                >
+                <div id="suggestions" class="suggestions hidden"></div>
+            </div>
+
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <p id="message"></p>
+
+        <div id="loader" class="loader hidden"></div>
+
+        <main id="weatherContent" class="hidden">
+
+            <section class="current-weather">
+                <div>
+                    <p class="small-label">CURRENT WEATHER</p>
+                    <h2 id="cityName">City</h2>
+                    <p id="localTime">Local time</p>
+                    <h1 id="temperature">--°C</h1>
+                    <p id="condition">Weather condition</p>
+                </div>
+
+                <img id="weatherIcon" src="" alt="Weather icon">
+            </section>
+
+            <section class="weather-details">
+
+                <div class="detail-card">
+                    <h3>Humidity</h3>
+                    <p id="humidity">--%</p>
+                </div>
+
+                <div class="detail-card">
+                    <h3>Wind Speed</h3>
+                    <p id="wind">-- km/h</p>
+                </div>
+
+                <div class="detail-card">
+                    <h3>Pressure</h3>
+                    <p id="pressure">-- mb</p>
+                </div>
+
+            </section>
+
+            <section class="forecast-section">
+                <h2>5-Day Forecast</h2>
+                <div id="forecast" class="forecast-grid"></div>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>Weather Dashboard | Powered by WeatherAPI</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
