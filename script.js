@@ -1,4 +1,4 @@
-const API_KEY = "PASTE_YOUR_API_KEY_HERE";
+const API_KEY = "e661e142d2304b529dc70452261012";
 const BASE_URL = "https://api.weatherapi.com/v1";
 
 const cityInput = document.getElementById("cityInput");
